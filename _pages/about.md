@@ -27,16 +27,20 @@ Overall, my goal is to make LLM systems and evaluations more predictable and tru
 
 ## Recent news
 
+- **December 2026:** Our paper [MENTOR: Procedural Shielding of Tool-Using LLM Agents](https://arxiv.org/abs/2610.17039) was accepted into ICLR 2027.
+
 - **October 2026:** In our new preprint [MENTOR: Procedural Shielding of Tool-Using LLM Agents](https://arxiv.org/abs/2610.17039), we introduce a formally-assisted runtime shield to guard and guide LLM agents' tool calls for compliance with policy manuals.
 
 - **September 2026:** I am visiting UPenn for 3 months to work with Dr. Hamed Hassani.
 
-- **July 2026:** I presented two recent preprints ([MANTRA: Synthesizing SMT-Validated Compliance Benchmarks for Tool-Using LLM Agents](https://arxiv.org/abs/2605.06334) and [Tokenization Multiplicity Leads to Arbitrary Price Variation in LLM-as-a-service](https://arxiv.org/abs/2506.06446)) in the Greeks in AI Symposium 2026.
 
-- **July 2026:** I presented our preprint [MANTRA: Synthesizing SMT-Validated Compliance Benchmarks for Tool-Using LLM Agents](https://arxiv.org/abs/2605.06334) in the _Failure Modes in Agentic AI_ workshop at ICML 2026.
 
 <details markdown="block">
   <summary>Past news</summary>
+
+- **July 2026:** I presented two recent preprints ([MANTRA: Synthesizing SMT-Validated Compliance Benchmarks for Tool-Using LLM Agents](https://arxiv.org/abs/2605.06334) and [Tokenization Multiplicity Leads to Arbitrary Price Variation in LLM-as-a-service](https://arxiv.org/abs/2506.06446)) in the Greeks in AI Symposium 2026.
+
+- **July 2026:** I presented our preprint [MANTRA: Synthesizing SMT-Validated Compliance Benchmarks for Tool-Using LLM Agents](https://arxiv.org/abs/2605.06334) in the _Failure Modes in Agentic AI_ workshop at ICML 2026.
 
 - **May 2026:** Our paper [Evaluation of Large Language Models via Coupled Token Generation](https://arxiv.org/abs/2502.01754) was presented in AISTATS 2026.
 
@@ -52,7 +56,7 @@ Overall, my goal is to make LLM systems and evaluations more predictable and tru
 ## Publications
 
 1. <a id="mentor"></a> **MENTOR: Procedural Shielding of Tool-Using LLM Agents**  \
-  _preprint_ \
+  _ICLR 2027_ \
   Ashwani Anand\*, **Ivi Chatzi**\*, Ritam Raha, Anne-Kathrin Schmuck \
   [[arxiv](https://arxiv.org/abs/2610.17039)]
   [[pdf](https://qvapil.github.io/files/mentor.pdf)]
